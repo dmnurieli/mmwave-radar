@@ -1,0 +1,15 @@
+{
+  "chip": "esp32",
+  "board": "esp32dev",
+  "fqbn": "esp32:esp32:esp32",
+  "flash_mode": "dio",
+  "flash_freq": "40m",
+  "flash_size": "4MB",
+  "offsets": {
+    "bootloader": "0x1000",
+    "partition-table": "0x8000",
+    "boot_app0": "0xe000",
+    "app": "0x10000",
+    "merged": "0x0"
+  }
+}
